@@ -55,6 +55,12 @@
     "price": "0",
     "priceCurrency": "USD"
   },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "featureList": [
     "Live stream to any browser on the same Wi-Fi (MJPEG)",
     "RTSP stream for VLC, OBS and media players, with optional audio",
@@ -64,63 +70,6 @@
     "Adjustable resolution, frame rate and JPEG quality",
     "Optional password protection for the stream and controls",
     "Privacy-first — no account, no cloud video, no ad tracking"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "en",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Do I need an internet connection?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. WebCam streams over your local Wi-Fi or LAN. As long as both devices are on the same network, the live feed works without any internet connection, and the video is not uploaded to a developer cloud."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need to install an app on the viewing device?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. In Browser mode the stream opens directly in Chrome, Safari, Edge or any browser, so a laptop, tablet or another phone just needs a web browser. For Streaming-apps mode you use a player like VLC or OBS."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it work with VLC and OBS?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Streaming-apps mode provides an RTSP URL with H.264 video and optional microphone audio that you can open in VLC, OBS and other media-player apps — handy for adding a phone as a camera source."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is the stream private and secure?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The feed stays on your local network and is never sent to a developer-operated cloud. You can also set a password to protect the stream and the browser controls, and use front or back camera as needed."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use the front or back camera, and fix the orientation?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. You can switch between front and back cameras, and use rotation and mirror controls so the picture looks right on the viewing device."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is WebCam free?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "WebCam has a free tier you can use right away, with per-session and daily time limits that are great for trying it and short tasks. WebCam Pro removes those limits for uninterrupted streaming, as a monthly subscription or a one-time permanent unlock."
-      }
-    }
   ]
 }
 </script>
@@ -275,8 +224,8 @@
         <p>Everything you need to set up and try a Wi-Fi camera.</p>
         <ul>
           <li>Browser and RTSP streaming</li>
-          <li>Browser sessions up to 10 minutes (30 min/day)</li>
-          <li>RTSP sessions up to 5 minutes</li>
+          <li>Browser streaming: 15 min/day, in one go or in short stretches</li>
+          <li>Streaming apps (RTSP): 5 min/day while an app watches</li>
           <li>QR share, snapshots and camera controls</li>
         </ul>
       </div>
@@ -328,8 +277,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/webcam/app.js"></script>

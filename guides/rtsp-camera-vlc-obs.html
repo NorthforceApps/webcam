@@ -68,43 +68,18 @@
   "description": "Use your phone as an RTSP camera source. WebCam's Streaming-apps mode gives you an RTSP URL with H.264 video and optional audio that opens in VLC, OBS and other players.",
   "mainEntityOfPage": "https://northforceapps.com/webcam/guides/rtsp-camera-vlc-obs.html",
   "image": "https://northforceapps.com/webcam/assets/feature_graphic.png",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "publisher": {
     "@type": "Organization",
-    "name": "Northforce Apps"
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "en",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What URL do I paste into VLC or OBS?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Switch to Streaming-apps mode and WebCam shows the RTSP address for your phone on the network. In VLC use Open Network Stream; in OBS add a Media Source and paste the RTSP URL."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it include audio?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "RTSP mode can include optional live audio from the device microphone alongside the H.264 video."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use it as a second camera in OBS?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Add the RTSP stream as a Media Source in an OBS scene to get an extra phone-camera angle."
-      }
-    }
-  ]
 }
 </script>
 </head>
@@ -182,8 +157,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/webcam/app.js"></script>
