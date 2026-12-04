@@ -101,20 +101,20 @@
   <img class="guide-hero" src="/webcam/assets/de/scene-06-second-angle.jpg" alt="Ein Handy liefert einen zweiten Kamerawinkel in OBS" loading="lazy">
 <p class="lede">Wenn du bereits VLC oder OBS nutzt, kann dein Handy dort eine Kameraquelle sein. Der Streaming-Apps-Modus von <a href="/webcam/de/">WebCam</a> veröffentlicht einen RTSP Stream — H.264 Video mit optionalem Live-Audio — den diese Apps direkt über dein Wi-Fi öffnen.</p>
 
-<h2>RTSP URL abrufen</h2>
-<p>Öffne WebCam und wechsle in den <strong>Streaming-Apps-Modus</strong>. WebCam zeigt die RTSP Adresse deines Handys im Netzwerk (eine <code>rtsp://…</code> URL). Lass Handy und Player im selben Wi-Fi.</p>
+<h2>Die Einrichtungsseite öffnen</h2>
+<p>Öffne WebCam, wechsle in den <strong>Streaming-Apps-Modus</strong> und tippe auf <strong>Start</strong>. Das Handy zeigt eine kurze Adresse wie <code>192.168.1.5:8080</code>. Gib sie in einen Browser am Computer ein, im selben Wi-Fi, und trage das Passwort ein, falls die Seite danach fragt. Diese Seite ist die Einrichtungsseite für VLC und OBS.</p>
 
 <h2>In VLC öffnen</h2>
 <ol>
-  <li>Wähle in VLC <strong>Medien → Netzwerkstream öffnen</strong>.</li>
-  <li>Füge die <code>rtsp://…</code> URL ein und drücke Wiedergabe.</li>
-  <li>Wenn die Wiedergabe verzögert wirkt, senke den Netzwerk-Cache von VLC für ein direkteres Live-Gefühl.</li>
+  <li>Klicke auf der Einrichtungsseite auf <strong>Open in VLC</strong>. Eine kleine Playlist-Datei wird heruntergeladen.</li>
+  <li>Öffne die Datei. VLC verbindet sich mit dem Handy und spielt die Kamera ab.</li>
+  <li>Lieber von Hand? Wähle in VLC <strong>Medien → Netzwerkstream öffnen</strong> und füge den <code>rtsp://…</code> Link ein, den die Seite anzeigt.</li>
 </ol>
 
 <h2>Zu OBS hinzufügen</h2>
 <ol>
-  <li>Füge in OBS einer Szene eine <strong>Medienquelle</strong> hinzu.</li>
-  <li>Deaktiviere <em>Lokale Datei</em> und füge die RTSP URL als Eingabe ein.</li>
+  <li>Klicke auf der Einrichtungsseite auf <strong>Copy link</strong>.</li>
+  <li>Füge in OBS einer Szene eine <strong>Medienquelle</strong> hinzu, deaktiviere <em>Lokale Datei</em> und füge den Link als Eingabe ein.</li>
   <li>Nutze sie als zusätzlichen Kamerawinkel oder starte die <strong>virtuelle Kamera</strong> von OBS, um das Handy in Meeting-Apps einzubinden.</li>
 </ol>
 
@@ -128,7 +128,7 @@
 
   <section class="faq">
     <h2>Häufige Fragen</h2>
-    <details><summary>Welche URL füge ich in VLC oder OBS ein?</summary><p>Wechsle in den Streaming-Apps-Modus. WebCam zeigt die RTSP Adresse deines Handys im Netzwerk. In VLC nutzt du Netzwerkstream öffnen; in OBS fügst du eine Medienquelle hinzu und kopierst die RTSP URL hinein.</p></details>
+    <details><summary>Welche URL füge ich in VLC oder OBS ein?</summary><p>Wechsle in den Streaming-Apps-Modus und gib die Adresse, die das Handy anzeigt, in einen Browser am Computer ein. Diese Seite hat einen Open in VLC Button und den RTSP Link zum Kopieren. In OBS fügst du eine Medienquelle hinzu, entfernst den Haken bei Lokale Datei und fügst den Link ein.</p></details>
     <details><summary>Ist Audio dabei?</summary><p>Der RTSP Modus kann optional Live-Audio vom Gerätemikrofon zusammen mit dem H.264 Video enthalten.</p></details>
     <details><summary>Kann ich es als zweite Kamera in OBS nutzen?</summary><p>Ja. Füge den RTSP Stream als Medienquelle in einer OBS Szene hinzu, um einen zusätzlichen Handykamera-Winkel zu erhalten.</p></details>
   </section>

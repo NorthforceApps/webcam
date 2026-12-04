@@ -101,20 +101,20 @@
   <img class="guide-hero" src="/webcam/assets/scene-06-second-angle.jpg" alt="A phone providing a second camera angle into OBS" loading="lazy">
 <p class="lede">If you already use VLC or OBS, your phone can be a camera source in them. <a href="/webcam/">WebCam</a>'s Streaming-apps mode publishes an RTSP stream — H.264 video with optional live audio — that those apps open directly over your Wi-Fi.</p>
 
-<h2>Get the RTSP URL</h2>
-<p>Open WebCam and switch to <strong>Streaming-apps mode</strong>. WebCam shows the RTSP address for your phone on the network (an <code>rtsp://…</code> URL). Keep the phone and the player on the same Wi-Fi.</p>
+<h2>Open the setup page</h2>
+<p>Open WebCam, switch to <strong>Streaming Apps mode</strong> and tap <strong>Start</strong>. The phone shows a short address such as <code>192.168.1.5:8080</code>. Type it into a browser on the computer, on the same Wi-Fi, and enter the password if the page asks for one. That page is the setup page for VLC and OBS.</p>
 
 <h2>Open it in VLC</h2>
 <ol>
-  <li>In VLC, choose <strong>Media → Open Network Stream</strong>.</li>
-  <li>Paste the <code>rtsp://…</code> URL and press Play.</li>
-  <li>If playback looks delayed, lower VLC's network caching for a more live feel.</li>
+  <li>On the setup page, press <strong>Open in VLC</strong>. A small playlist file downloads.</li>
+  <li>Open the file. VLC connects to the phone and plays the camera.</li>
+  <li>Prefer to do it by hand? In VLC choose <strong>Media → Open Network Stream</strong> and paste the <code>rtsp://…</code> link shown on the page.</li>
 </ol>
 
 <h2>Add it to OBS</h2>
 <ol>
-  <li>In OBS, add a <strong>Media Source</strong> to a scene.</li>
-  <li>Untick <em>Local File</em> and paste the RTSP URL as the input.</li>
+  <li>On the setup page, press <strong>Copy link</strong>.</li>
+  <li>In OBS, add a <strong>Media Source</strong> to a scene, untick <em>Local File</em> and paste the link as the input.</li>
   <li>Use it as an extra camera angle, or start OBS's <strong>virtual camera</strong> to feed the phone into meeting apps.</li>
 </ol>
 
@@ -128,7 +128,7 @@
 
   <section class="faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>What URL do I paste into VLC or OBS?</summary><p>Switch to Streaming-apps mode and WebCam shows the RTSP address for your phone on the network. In VLC use Open Network Stream; in OBS add a Media Source and paste the RTSP URL.</p></details>
+    <details><summary>What URL do I paste into VLC or OBS?</summary><p>Switch to Streaming Apps mode and type the address the phone shows into a browser on the computer. That page has an Open in VLC button and the RTSP link to copy. In OBS, add a Media Source, untick Local File and paste the link.</p></details>
     <details><summary>Does it include audio?</summary><p>RTSP mode can include optional live audio from the device microphone alongside the H.264 video.</p></details>
     <details><summary>Can I use it as a second camera in OBS?</summary><p>Yes. Add the RTSP stream as a Media Source in an OBS scene to get an extra phone-camera angle.</p></details>
   </section>
