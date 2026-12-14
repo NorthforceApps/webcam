@@ -44,14 +44,14 @@
 </header>
 <main class="doc">
 <h1>Privacy Policy</h1>
-  <p class="eff">Effective date: August 21, 2026</p>
-  <p class="lede">WebCam is a local-network streaming app for Android. It lets you stream your phone camera on the same Wi-Fi or LAN using either a browser-based MJPEG stream or an RTSP stream for compatible clients such as VLC or OBS. Its core features work without an account or sign-in. This policy explains what data is processed, how it is used, and your choices.</p>
+  <p class="eff">Effective date: December 14, 2026</p>
+  <p class="lede">WebCam is a camera streaming app for Android. It lets you watch your phone camera on the same Wi-Fi or LAN — in a browser (MJPEG), on a TV through Google Cast, or in streaming apps such as VLC or OBS (RTSP) — and, if you choose, broadcast it live to YouTube or another RTMP server. Its features work without a WebCam account or sign-in. This policy explains what data is processed, how it is used, and your choices.</p>
 
   <h2>1. Summary</h2>
   <ul>
     <li>WebCam does not require account creation.</li>
     <li>WebCam does not use a developer-operated cloud streaming service.</li>
-    <li>Camera video is processed on your device and shared locally on your network.</li>
+    <li>Camera video is processed on your device and shared on your local network. It leaves your network only when you start a Live broadcast, and then goes straight to the server you entered.</li>
     <li>Core camera streaming stays local; production builds may collect limited, pseudonymous app-improvement analytics and crash diagnostics.</li>
     <li>We do not sell your personal data.</li>
     <li>Payments are handled by Google Play Billing.</li>
@@ -60,27 +60,30 @@
   </ul>
 
   <h2>2. Information We Process</h2>
-  <p><strong>Camera and microphone:</strong> camera video is captured for live streaming and snapshots. In RTSP (Streaming-apps) mode, WebCam can also use the device microphone to include optional live audio in the stream. This media is shared on your local network for viewing and is not uploaded to developer-operated servers.</p>
-  <p><strong>App settings stored on your device:</strong> stream mode, selected camera, resolution, frame rate, JPEG quality, RTSP bitrate, RTSP port, rotation, mirror, onboarding state, and an optional password for protecting the local web stream and RTSP access.</p>
-  <p><strong>Connection details:</strong> when a viewer connects to the local stream, the app may temporarily process basic connection details such as local IP address, client type or user agent, requested path, and connection time, so it can show connected clients inside the app.</p>
+  <p><strong>Camera and microphone:</strong> camera video is captured for live streaming, snapshots, photos and recordings. WebCam can also use the device microphone for optional sound in Streaming Apps (RTSP) mode, on the TV, in recordings and in Live broadcasts. In Browser, TV and Streaming Apps modes this media is shared on your local network for viewing and is not uploaded to developer-operated servers. Photos and recordings you save stay on your phone, in the folder you choose.</p>
+  <p><strong>Live broadcasts:</strong> when you start a Live broadcast, WebCam sends the camera video, and the microphone sound if you turn it on, directly from your phone to the RTMP or RTMPS server you entered, such as YouTube Live. It does not pass through developer-operated servers. Broadcasts start muted. What that service does with your broadcast is governed by its own terms and privacy policy (for YouTube, the Google Privacy Policy).</p>
+  <p><strong>App settings stored on your device:</strong> stream mode, selected camera, resolution, frame rate, JPEG quality, RTSP bitrate, RTSP port, rotation, mirror, onboarding state, an optional password for protecting the local web stream and RTSP access, and the Live server address and stream key (kept in app storage that is excluded from device backups).</p>
+  <p><strong>Connection details:</strong> when a viewer or a TV connects to the local stream, the app may temporarily process basic connection details such as local IP address, client type or user agent, requested path, and connection time, so it can show connected clients inside the app.</p>
 
   <h2>3. Permissions Used</h2>
   <ul>
     <li><strong>CAMERA</strong> — live video capture and snapshots.</li>
-    <li><strong>RECORD_AUDIO</strong> — optional live audio when you use RTSP (Streaming-apps) mode.</li>
+    <li><strong>RECORD_AUDIO</strong> — optional sound in Streaming Apps mode, on the TV, in recordings and in Live broadcasts.</li>
+    <li><strong>ACCESS_NETWORK_STATE</strong>, <strong>ACCESS_WIFI_STATE</strong> and <strong>CHANGE_WIFI_MULTICAST_STATE</strong> — find TVs and other Google Cast devices on your Wi-Fi, and show the phone's address on your network.</li>
+    <li><strong>WRITE_EXTERNAL_STORAGE</strong> — Android 8–9 only: save photos and recordings to Pictures and Movies.</li>
     <li><strong>POST_NOTIFICATIONS</strong> — the foreground-service notification (Android 13+).</li>
     <li><strong>FOREGROUND_SERVICE</strong> (with <strong>_CAMERA</strong> and <strong>_MICROPHONE</strong>) — keep streaming reliable while running.</li>
-    <li><strong>INTERNET</strong> — the local browser interface and optional Firebase services.</li>
+    <li><strong>INTERNET</strong> — the local browser interface, TV casting, Live broadcasts and optional Firebase services.</li>
   </ul>
 
   <h2>4. In-App Purchases</h2>
-  <p>WebCam offers a Pro upgrade that removes the free tier's per-session and daily streaming limits. Pro is available as a subscription or a one-time permanent unlock. Purchases and entitlement are handled by Google Play Billing; WebCam stores only your entitlement state locally.</p>
+  <p>WebCam offers a Pro upgrade that removes the free tier's daily time limits. Pro is sold as one-time passes (a day, a week, a month or a year) that do not renew, or as a permanent lifetime unlock; there is no subscription. Purchases and entitlement are handled by Google Play Billing; WebCam stores only your entitlement state locally.</p>
 
   <h2>5. Data Sharing</h2>
-  <p>WebCam does not sell your personal data. Stream content is intended for local-network viewing and is not uploaded to developer-operated servers. WebCam does not create a developer-hosted user profile for you and does not require sign-in to use local streaming.</p>
+  <p>WebCam does not sell your personal data. In Browser, TV and Streaming Apps modes, stream content is for local-network viewing and is not uploaded to developer-operated servers. A Live broadcast goes only to the server you entered, at your request. WebCam does not create a developer-hosted user profile for you and does not require sign-in to use local streaming.</p>
 
   <h2>6. Firebase (Production Builds)</h2>
-  <p>Production releases may use Firebase Analytics and Firebase Crashlytics for basic, pseudonymous usage analytics and crash diagnostics so we can improve the app. They do not collect personal details such as your name, email or postal address, and they do not receive your camera or microphone stream. This information is not used for advertising, personal profiling or sale. Firebase is provided by Google and is subject to Google's own terms and privacy practices.</p>
+  <p>Production releases may use Firebase Analytics and Firebase Crashlytics for basic, pseudonymous usage analytics and crash diagnostics so we can improve the app. They do not collect personal details such as your name, email or postal address, and they do not receive your camera or microphone stream, or your Live server address or stream key. This information is not used for advertising, personal profiling or sale. Firebase is provided by Google and is subject to Google's own terms and privacy practices.</p>
 
   <h2>7. Website Analytics</h2>
   <p>The public WebCam website may use Google Analytics to measure page visits, referrers, approximate geography, browser/device information, and interactions with the site. This helps us understand whether the website and guides are useful. Website analytics do not include camera or microphone stream content or payment card data. See <a href="https://policies.google.com/privacy" rel="noopener">Google privacy</a>.</p>

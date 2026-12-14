@@ -44,15 +44,15 @@
 </header>
 <main class="doc">
 <h1>Datenschutzerklärung</h1>
-  <p class="eff">Gültig ab: 21. August 2026</p>
-  <p class="lede">WebCam ist eine Streaming-App für Android im lokalen Netzwerk. Sie ermöglicht dir, deine Handykamera im selben Wi-Fi oder LAN zu streamen, entweder mit einem browserbasierten MJPEG Stream oder einem RTSP Stream für kompatible Clients wie VLC oder OBS. Die Kernfunktionen funktionieren ohne Konto oder Anmeldung. Diese Erklärung beschreibt, welche Daten verarbeitet werden, wie sie verwendet werden und welche Wahlmöglichkeiten du hast.</p>
+  <p class="eff">Gültig ab: 14. Dezember 2026</p>
+  <p class="lede">WebCam ist eine Kamera-Streaming-App für Android. Du kannst deine Handykamera im selben Wi-Fi oder LAN ansehen – im Browser (MJPEG), auf einem Fernseher über Google Cast oder in Streaming-Apps wie VLC oder OBS (RTSP) – und sie, wenn du möchtest, live an YouTube oder einen anderen RTMP-Server senden. Die Funktionen kommen ohne WebCam-Konto oder Anmeldung aus. Diese Erklärung beschreibt, welche Daten verarbeitet werden, wie sie verwendet werden und welche Wahlmöglichkeiten du hast.</p>
 
   <h2>1. Zusammenfassung</h2>
   <ul>
     <li>WebCam erfordert keine Kontoerstellung.</li>
     <li>WebCam nutzt keinen vom Entwickler betriebenen Cloud-Streaming-Dienst.</li>
-    <li>Kameravideo wird auf deinem Gerät verarbeitet und lokal in deinem Netzwerk geteilt.</li>
-    <li>Das Kamera-Streaming bleibt lokal; Produktionsversionen können begrenzte, pseudonyme Nutzungsdaten und Absturzdiagnosen zur Verbesserung der App erfassen.</li>
+    <li>Kameravideo wird auf deinem Gerät verarbeitet und in deinem lokalen Netzwerk geteilt. Es verlässt dein Netzwerk nur, wenn du eine Live-Übertragung startest, und geht dann direkt an den Server, den du eingegeben hast.</li>
+    <li>Browser-, TV- und Streaming-Apps-Streams bleiben lokal; Produktionsversionen können begrenzte, pseudonyme Nutzungsdaten und Absturzdiagnosen zur Verbesserung der App erfassen.</li>
     <li>Wir verkaufen deine personenbezogenen Daten nicht.</li>
     <li>Zahlungen werden über Google Play Billing abgewickelt.</li>
     <li>Wenn Firebase in einem Build aktiviert ist, können Crash-Diagnosen und begrenzte Analytics erfasst werden (siehe Abschnitt 6).</li>
@@ -60,27 +60,30 @@
   </ul>
 
   <h2>2. Informationen, die wir verarbeiten</h2>
-  <p><strong>Kamera und Mikrofon:</strong> Kameravideo wird für Live-Streaming und snapshots erfasst. Im RTSP (Streaming-Apps)-Modus kann WebCam außerdem das Gerätemikrofon nutzen, um optionales Live-Audio in den Stream einzubinden. Diese Medien werden zur Anzeige in deinem lokalen Netzwerk geteilt und nicht auf vom Entwickler betriebene Server hochgeladen.</p>
-  <p><strong>Auf deinem Gerät gespeicherte App-Einstellungen:</strong> Stream-Modus, ausgewählte Kamera, Auflösung, Bildrate, JPEG Qualität, RTSP Bitrate, RTSP Port, Drehung, Spiegelung, Onboarding-Status und ein optionales Passwort zum Schutz des lokalen Webstreams und des RTSP Zugriffs.</p>
-  <p><strong>Verbindungsdetails:</strong> Wenn sich ein Betrachter mit dem lokalen Stream verbindet, kann die App vorübergehend grundlegende Verbindungsdetails verarbeiten, etwa lokale IP address, Client-Typ oder User-Agent, angeforderter Pfad und Verbindungszeit, damit verbundene Clients in der App angezeigt werden können.</p>
+  <p><strong>Kamera und Mikrofon:</strong> Kameravideo wird für Live-Streaming, Schnappschüsse, Fotos und Aufnahmen erfasst. WebCam kann außerdem das Gerätemikrofon für optionalen Ton im Streaming-Apps-Modus (RTSP), auf dem Fernseher, in Aufnahmen und in Live-Übertragungen nutzen. Im Browser-, TV- und Streaming-Apps-Modus werden diese Medien zur Anzeige in deinem lokalen Netzwerk geteilt und nicht auf vom Entwickler betriebene Server hochgeladen. Fotos und Aufnahmen, die du speicherst, bleiben auf deinem Handy, im Ordner deiner Wahl.</p>
+  <p><strong>Live-Übertragungen:</strong> Wenn du eine Live-Übertragung startest, sendet WebCam das Kamerabild und, wenn du es einschaltest, den Mikrofonton direkt von deinem Handy an den RTMP- oder RTMPS-Server, den du eingegeben hast, zum Beispiel YouTube Live. Die Übertragung läuft nicht über vom Entwickler betriebene Server. Übertragungen starten stummgeschaltet. Was dieser Dienst mit deiner Übertragung macht, regeln seine eigenen Bedingungen und Datenschutzbestimmungen (bei YouTube die Datenschutzerklärung von Google).</p>
+  <p><strong>Auf deinem Gerät gespeicherte App-Einstellungen:</strong> Stream-Modus, ausgewählte Kamera, Auflösung, Bildrate, JPEG Qualität, RTSP Bitrate, RTSP Port, Drehung, Spiegelung, Onboarding-Status ein optionales Passwort zum Schutz des lokalen Webstreams und des RTSP Zugriffs sowie die Live-Serveradresse und der Streamschlüssel (in einem App-Speicher, der von Gerätesicherungen ausgenommen ist).</p>
+  <p><strong>Verbindungsdetails:</strong> Wenn sich ein Betrachter oder ein Fernseher mit dem lokalen Stream verbindet, kann die App vorübergehend grundlegende Verbindungsdetails verarbeiten, etwa lokale IP address, Client-Typ oder User-Agent, angeforderter Pfad und Verbindungszeit, damit verbundene Clients in der App angezeigt werden können.</p>
 
   <h2>3. Verwendete Berechtigungen</h2>
   <ul>
     <li><strong>CAMERA</strong> — Live-Videoaufnahme und snapshots.</li>
-    <li><strong>RECORD_AUDIO</strong> — optionales Live-Audio bei Nutzung des RTSP (Streaming-Apps)-Modus.</li>
+    <li><strong>RECORD_AUDIO</strong> — optionaler Ton im Streaming-Apps-Modus, auf dem Fernseher, in Aufnahmen und in Live-Übertragungen.</li>
+    <li><strong>ACCESS_NETWORK_STATE</strong>, <strong>ACCESS_WIFI_STATE</strong> und <strong>CHANGE_WIFI_MULTICAST_STATE</strong> — Fernseher und andere Google-Cast-Geräte in deinem Wi-Fi finden und die Adresse des Handys in deinem Netzwerk anzeigen.</li>
+    <li><strong>WRITE_EXTERNAL_STORAGE</strong> — nur Android 8–9: Fotos und Aufnahmen in Pictures und Movies speichern.</li>
     <li><strong>POST_NOTIFICATIONS</strong> — die Benachrichtigung des Vordergrunddienstes (Android 13+).</li>
     <li><strong>FOREGROUND_SERVICE</strong> (mit <strong>_CAMERA</strong> und <strong>_MICROPHONE</strong>) — hält das Streaming während der Ausführung zuverlässig.</li>
-    <li><strong>INTERNET</strong> — die lokale Browseroberfläche und optionale Firebase Dienste.</li>
+    <li><strong>INTERNET</strong> — die lokale Browseroberfläche, das Streamen auf den Fernseher, Live-Übertragungen und optionale Firebase Dienste.</li>
   </ul>
 
   <h2>4. In-App-Käufe</h2>
-  <p>WebCam bietet ein Pro Upgrade, das die Sitzungs- und Tageslimits der kostenlosen Version entfernt. Pro ist als Abo oder als einmalige dauerhafte Freischaltung verfügbar. Käufe und Berechtigungen werden über Google Play Billing abgewickelt; WebCam speichert nur deinen Berechtigungsstatus lokal.</p>
+  <p>WebCam bietet ein Pro Upgrade, das die Tageslimits der kostenlosen Version entfernt. Pro gibt es als einmalige Pässe (ein Tag, eine Woche, ein Monat oder ein Jahr), die sich nicht verlängern, oder als dauerhafte Lifetime-Freischaltung; ein Abo gibt es nicht. Käufe und Berechtigungen werden über Google Play Billing abgewickelt; WebCam speichert nur deinen Berechtigungsstatus lokal.</p>
 
   <h2>5. Datenweitergabe</h2>
-  <p>WebCam verkauft deine personenbezogenen Daten nicht. Stream-Inhalte sind für die Anzeige im lokalen Netzwerk vorgesehen und werden nicht auf vom Entwickler betriebene Server hochgeladen. WebCam erstellt kein vom Entwickler gehostetes Nutzerprofil für dich und verlangt keine Anmeldung, um lokales Streaming zu nutzen.</p>
+  <p>WebCam verkauft deine personenbezogenen Daten nicht. Im Browser-, TV- und Streaming-Apps-Modus sind Stream-Inhalte für die Anzeige im lokalen Netzwerk vorgesehen und werden nicht auf vom Entwickler betriebene Server hochgeladen. Eine Live-Übertragung geht nur an den Server, den du eingegeben hast, und nur auf deinen Wunsch. WebCam erstellt kein vom Entwickler gehostetes Nutzerprofil für dich und verlangt keine Anmeldung, um lokales Streaming zu nutzen.</p>
 
   <h2>6. Firebase (Production Builds)</h2>
-  <p>Produktionsversionen können Firebase Analytics und Firebase Crashlytics für grundlegende, pseudonyme Nutzungsdaten und Absturzdiagnosen verwenden, damit wir die App verbessern können. Persönliche Angaben wie Name, E-Mail- oder Postadresse sowie dein Kamera- oder Mikrofonstream werden dabei nicht erfasst. Die Daten werden nicht für Werbung, persönliche Profile oder den Verkauf genutzt. Firebase wird von Google bereitgestellt und unterliegt den eigenen Bedingungen und Datenschutzpraktiken von Google.</p>
+  <p>Produktionsversionen können Firebase Analytics und Firebase Crashlytics für grundlegende, pseudonyme Nutzungsdaten und Absturzdiagnosen verwenden, damit wir die App verbessern können. Persönliche Angaben wie Name, E-Mail- oder Postadresse sowie dein Kamera- oder Mikrofonstream, deine Live-Serveradresse und dein Streamschlüssel werden dabei nicht erfasst. Die Daten werden nicht für Werbung, persönliche Profile oder den Verkauf genutzt. Firebase wird von Google bereitgestellt und unterliegt den eigenen Bedingungen und Datenschutzpraktiken von Google.</p>
 
   <h2>7. Website-Analytics</h2>
   <p>Die öffentliche WebCam-Website kann Google Analytics verwenden, um Seitenbesuche, Verweise, ungefähre geografische Angaben, Browser-/Geräteinformationen und Interaktionen mit der Website zu messen. So verstehen wir, ob die Website und die Anleitungen nützlich sind. Website-Analytics enthalten keinen Kamera- oder Mikrofonstream und keine Zahlungskartendaten. Siehe <a href="https://policies.google.com/privacy" rel="noopener">Google-Datenschutz</a>.</p>
