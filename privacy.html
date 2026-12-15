@@ -44,18 +44,18 @@
 </header>
 <main class="doc">
 <h1>Privacy Policy</h1>
-  <p class="eff">Effective date: December 14, 2026</p>
-  <p class="lede">WebCam is a camera streaming app for Android. It lets you watch your phone camera on the same Wi-Fi or LAN — in a browser (MJPEG), on a TV through Google Cast, or in streaming apps such as VLC or OBS (RTSP) — and, if you choose, broadcast it live to YouTube or another RTMP server. Its features work without a WebCam account or sign-in. This policy explains what data is processed, how it is used, and your choices.</p>
+  <p class="eff">Effective date: December 15, 2026</p>
+  <p class="lede">WebCam is a camera streaming app for Android developed by Northforce Apps. It lets you watch your phone camera on the same Wi-Fi or LAN — in a browser (MJPEG), on a TV through Google Cast, or in streaming apps such as VLC or OBS (RTSP) — and, if you choose, broadcast it live to YouTube or another RTMP server. Its features work without a WebCam account or sign-in. This policy explains what data is processed, how it is used, and your choices.</p>
 
   <h2>1. Summary</h2>
   <ul>
     <li>WebCam does not require account creation.</li>
     <li>WebCam does not use a developer-operated cloud streaming service.</li>
     <li>Camera video is processed on your device and shared on your local network. It leaves your network only when you start a Live broadcast, and then goes straight to the server you entered.</li>
-    <li>Core camera streaming stays local; production builds may collect limited, pseudonymous app-improvement analytics and crash diagnostics.</li>
+    <li>Core camera streaming stays local; production builds use Firebase Analytics and Crashlytics for limited, pseudonymous app-improvement analytics and crash diagnostics (see Section 6).</li>
     <li>We do not sell your personal data.</li>
     <li>Payments are handled by Google Play Billing.</li>
-    <li>If Firebase is enabled in a build, crash diagnostics and limited analytics may be collected (see Section 6).</li>
+    <li>Pseudonymous analytics and crash diagnostics are automatically deleted within 90 days (see Section 7).</li>
     <li>The public WebCam website may use Google Analytics to understand page visits and improve the site.</li>
   </ul>
 
@@ -83,20 +83,28 @@
   <p>WebCam does not sell your personal data. In Browser, TV and Streaming Apps modes, stream content is for local-network viewing and is not uploaded to developer-operated servers. A Live broadcast goes only to the server you entered, at your request. WebCam does not create a developer-hosted user profile for you and does not require sign-in to use local streaming.</p>
 
   <h2>6. Firebase (Production Builds)</h2>
-  <p>Production releases may use Firebase Analytics and Firebase Crashlytics for basic, pseudonymous usage analytics and crash diagnostics so we can improve the app. They do not collect personal details such as your name, email or postal address, and they do not receive your camera or microphone stream, or your Live server address or stream key. This information is not used for advertising, personal profiling or sale. Firebase is provided by Google and is subject to Google's own terms and privacy practices.</p>
+  <p>Production releases use Firebase Analytics and Firebase Crashlytics for basic, pseudonymous usage analytics and crash diagnostics so we can improve the app's features and reliability. They do not collect personal details such as your name, email or postal address, and they do not receive your camera or microphone stream, or your Live server address or stream key. This information is not used for advertising, personal profiling or sale. Firebase is provided by Google and is subject to Google's own terms and privacy practices.</p>
   <p>This data is: approximate location (a region such as country or city, which Google Analytics derives from your device's masked IP address; WebCam does not use GPS or device location and asks for no location permission), app interactions (screens and features used, streaming outcomes and purchase-flow steps), purchase history (in-app purchase events with product and price, recorded by Google Analytics; no payment card details), crash logs and diagnostics (stack traces, app version, Android version and device model), and pseudonymous app-instance and installation identifiers. The advertising ID is not collected.</p>
 
-  <h2>7. Website Analytics</h2>
+  <h2>7. Data Security, Retention and Deletion</h2>
+  <ul>
+    <li><strong>Encryption in transit:</strong> Firebase Analytics and Crashlytics data is transmitted over HTTPS (TLS). Built-in YouTube Live presets use RTMPS (TLS). When you enter a custom RTMP server URL, transport security depends on whether that server uses <code>rtmps://</code> or <code>rtmp://</code>.</li>
+    <li><strong>Automatic deletion (within 90 days):</strong> Pseudonymous Firebase Analytics event and user data (and raw analytics exports) is configured to expire automatically after 2 months (60 days), and Firebase Crashlytics crash diagnostics are automatically deleted within 90 days. Because WebCam does not create user accounts or store user profiles on developer servers, there is no developer-hosted account to delete.</li>
+    <li><strong>Data stored on your device:</strong> App settings, saved photos, recordings, and your Live server address and stream key remain only on your phone (with the stream key excluded from device backups). You can remove them at any time by clearing the stream key in the app, deleting saved media from your chosen folder, clearing app data in Android settings, or uninstalling WebCam.</li>
+    <li><strong>Live broadcasts:</strong> Broadcasts sent to YouTube Live or another RTMP server go straight to that service and are retained or deleted under your account and settings on that platform.</li>
+  </ul>
+
+  <h2>8. Website Analytics</h2>
   <p>The public WebCam website may use Google Analytics to measure page visits, referrers, approximate geography, browser/device information, and interactions with the site. This helps us understand whether the website and guides are useful. Website analytics do not include camera or microphone stream content or payment card data. See <a href="https://policies.google.com/privacy" rel="noopener">Google privacy</a>.</p>
 
-  <h2>8. Children</h2>
+  <h2>9. Children</h2>
   <p>WebCam is a general-purpose utility and is not directed to children. It does not knowingly collect personal information from children.</p>
 
-  <h2>9. Changes</h2>
+  <h2>10. Changes</h2>
   <p>We may update this policy as the app evolves. Material changes will be reflected by updating the effective date above.</p>
 
-  <h2>10. Contact</h2>
-  <p>Questions about this policy? Contact <a href="mailto:northforceapps@protonmail.com">northforceapps@protonmail.com</a>.</p>
+  <h2>11. Contact</h2>
+  <p>Questions about this policy or privacy practices? Contact Northforce Apps at <a href="mailto:northforceapps@protonmail.com">northforceapps@protonmail.com</a>.</p>
 
 </main>
 <footer>
